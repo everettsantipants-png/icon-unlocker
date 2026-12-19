@@ -1,0 +1,85 @@
+{
+    "geode": "6.1.0",
+   "gd": {
+    "win": "2.2091",
+    "android": "2.2091",
+    "mac": "2.2091"
+},
+    "version": "v1.0.0",
+    "id": "3vegd.motivational-milestones",
+    "name": "Motivational Milestones",
+    "developer": "3vegd",
+    "description": "Shows motivational quotes (and friendly roasts of pro players) under the progress bar at 10%, 25% and 50% of Demon levels.",
+    "dependencies": {
+        "geode.node-ids": ">=v1.23.3"
+    },
+    "resources": {
+        "files": [
+            "resources/*.mp3",
+            "resources/*.ogg"
+        ]
+    },
+    "settings": {
+        "enabled": {
+            "type": "bool",
+            "name": "Enable Mod",
+            "description": "Master switch. When off, no notifications or sounds happen.",
+            "default": true
+        },
+        "animation-style": {
+            "type": "string",
+            "name": "Animation Style",
+            "description": "How the message enters: a smooth <cy>Fade In</c> or a bouncy <cy>Jump In</c>.",
+            "default": "Fade In",
+            "one-of": ["Fade In", "Jump In"]
+        },
+        "sound-enabled": {
+            "type": "bool",
+            "name": "Play Sound",
+            "description": "Play a sound effect when a message appears.",
+            "default": true
+        },
+        "sound-volume": {
+            "type": "float",
+            "name": "Sound Volume",
+            "description": "Volume of the notification sound (0 = silent, 1 = full).",
+            "default": 0.7,
+            "min": 0.0,
+            "max": 1.0,
+            "control": {
+                "slider": true,
+                "input": true
+            }
+        },
+        "show-10": {
+            "type": "bool",
+            "name": "Show at 10%",
+            "description": "Show a message when you first reach 10% in an attempt.",
+            "default": true
+        },
+        "show-25": {
+            "type": "bool",
+            "name": "Show at 25%",
+            "description": "Show a message when you first reach 25% in an attempt.",
+            "default": true
+        },
+        "show-50": {
+            "type": "bool",
+            "name": "Show at 50%",
+            "description": "Show a message when you first reach 50% in an attempt.",
+            "default": true
+        },
+        "show-platformer": {
+            "type": "bool",
+            "name": "Show at Platformer Checkpoint",
+            "description": "Show a message at the first checkpoint of an attempt in Platformer Demons.",
+            "default": true
+        },
+        "show-in-practice": {
+            "type": "bool",
+            "name": "Show in Practice Mode",
+            "description": "Allow notifications while in Practice Mode (re-runs from a checkpoint never re-trigger a milestone you already passed).",
+            "default": true
+        }
+    }
+}
