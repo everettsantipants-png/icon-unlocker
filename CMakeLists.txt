@@ -9,9 +9,9 @@ else()
 endif()
 set(CMAKE_CXX_VISIBILITY_PRESET hidden)
 
-project(MotivationalMilestones VERSION 1.0.0)
+project(IconUnlocker VERSION 1.0.0)
 
-# Every .cpp in src/ is compiled. Quotes.hpp is header-only.
+# Every .cpp in src/ is compiled.
 file(GLOB SOURCES CONFIGURE_DEPENDS src/*.cpp)
 
 add_library(${PROJECT_NAME} SHARED ${SOURCES})
